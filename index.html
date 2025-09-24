@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Compras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Lista de Compras</h1>
+
+    <div class="input-area">
+      <input type="text" id="produtoInput" placeholder="Digite o nome do produto...">
+      <button onclick="adicionarProduto()">Adicionar</button>
+    </div>
+
+    <ul id="listaProdutos"></ul>
+
+    <div class="status">
+      <p> Comprados: <span id="comprados">0</span></p>
+      <p>Restantes: <span id="restantes">0</span></p>
+    </div>
+
+    <button id="limparLista" onclick="limparLista()">🗑️ Limpar Lista</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
